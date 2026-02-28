@@ -1,0 +1,32 @@
+# Interview Reporter Configuration
+
+# Ollama Configuration
+ollama:
+  # Model to use (llama3.2, llama2, mistral, etc.)
+  model: llama3.2
+  # Ollama server host
+  host: http://localhost:11434
+  # Request timeout in seconds
+  timeout: 300
+
+# Whisper Configuration
+whisper:
+  # Model size (tiny, base, small, medium, large)
+  # Larger = more accurate but slower
+  model: base
+  # Device for transcription (cpu or cuda)
+  device: cpu
+
+# Report Configuration
+reports:
+  # Output format (pdf, json, or both)
+  format: pdf
+  # Report template (professional or detailed)
+  template: professional
+
+# Processing Configuration
+processing:
+  # Process candidates in parallel
+  parallel: false
+  # Maximum number of parallel workers
+  max_workers: 4
